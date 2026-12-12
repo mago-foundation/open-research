@@ -1,0 +1,1439 @@
+{
+  "seed": "mago-skill-scan-2026-12",
+  "total_eligible_unique_skills": 1330,
+  "sample_size": 30,
+  "generated_at_utc": "2026-12-06T14:51:55.613Z",
+  "samples": [
+    {
+      "repo": "alirezarezvani/claude-skills",
+      "repo_id": 1079084637,
+      "commit_sha": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "stars": 30964,
+      "skill_path": "marketing-skill/skills/social-content",
+      "digest": "sha256:14bede11540d135d737420841e18dab88f9cf6b22432c889669e297933e5a3eb",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1079084637/marketing-skill/skills/social-content",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:14bede11540d135d737420841e18dab88f9cf6b22432c889669e297933e5a3eb",
+          "web_hosts": [],
+          "scripts": [],
+          "programs": [],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: []\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  # shell: false is left out: no code was found, but instructions in plain words can still ask for commands. Add it if the Skill never runs any.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "rohitg00/agentmemory",
+      "repo_id": 1166408297,
+      "commit_sha": "6108cfbbdd7d980894ea56a07075da5f3ad32c9c",
+      "stars": 30784,
+      "skill_path": "plugin/skills/agentmemory-rest-api",
+      "digest": "sha256:942fbb61b29bc465e9af17dca8fd49e950d5a480420fb05c200f048dbd9475be",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1166408297/plugin/skills/agentmemory-rest-api",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:942fbb61b29bc465e9af17dca8fd49e950d5a480420fb05c200f048dbd9475be",
+          "web_hosts": [
+            "localhost"
+          ],
+          "scripts": [
+            {
+              "path": "SKILL.md",
+              "reason": "1 shell code block"
+            }
+          ],
+          "programs": [
+            "-H",
+            "-d",
+            "curl",
+            "test"
+          ],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: [\"localhost\"]\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true\nrequires:\n  binaries: [\"curl\"]\n  # Well-known programs the check found in the code; add any others the Skill runs.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "voyager-crew/voyager",
+      "repo_id": 1069943001,
+      "commit_sha": "38cb9ceb477c408aca7f3c257eeab9a1cc2e14eb",
+      "stars": 20853,
+      "skill_path": ".agents/skills/voyager-contribute",
+      "digest": "sha256:a29f1c3833737d71de5a3ee9b1c6cf4fa012acaefbb87efec069f9b5a7356161",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1069943001/.agents/skills/voyager-contribute",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:a29f1c3833737d71de5a3ee9b1c6cf4fa012acaefbb87efec069f9b5a7356161",
+          "web_hosts": [],
+          "scripts": [],
+          "programs": [],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: []\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  # shell: false is left out: no code was found, but instructions in plain words can still ask for commands. Add it if the Skill never runs any.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "wshobson/agents",
+      "repo_id": 1025856648,
+      "commit_sha": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+      "stars": 43268,
+      "skill_path": "plugins/data-engineering/skills/spark-optimization",
+      "digest": "sha256:067a6ba64177a5ca2f4bd7d815fe0be5e153f4651d721d5173329dc896b6be48",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1025856648/plugins/data-engineering/skills/spark-optimization",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:067a6ba64177a5ca2f4bd7d815fe0be5e153f4651d721d5173329dc896b6be48",
+          "web_hosts": [],
+          "scripts": [],
+          "programs": [],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: []\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "Imbad0202/academic-research-skills",
+      "repo_id": 1167300963,
+      "commit_sha": "97ae9e7961b6efd1faf6b3b9161c8460fa3dccd0",
+      "stars": 59801,
+      "skill_path": "academic-paper-reviewer",
+      "digest": "sha256:37e2a0b7d76d79641c07b487c8c64ae8e334c70ac9d112c8200211fd18e3a7e4",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1167300963/academic-paper-reviewer",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:37e2a0b7d76d79641c07b487c8c64ae8e334c70ac9d112c8200211fd18e3a7e4",
+          "web_hosts": [
+            "doi.org",
+            "github.com"
+          ],
+          "scripts": [
+            {
+              "path": "references/review_panel_provenance_protocol.md",
+              "reason": "1 shell code block"
+            }
+          ],
+          "programs": [
+            "python"
+          ],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: [\"doi.org\", \"github.com\"]\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true\nrequires:\n  binaries: [\"python\"]\n  # Well-known programs the check found in the code; add any others the Skill runs.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "repo_id": 1176011916,
+      "commit_sha": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "stars": 71400,
+      "skill_path": "nsight-graphics/agent-harness/cli_anything/nsight_graphics/skills",
+      "digest": "sha256:7fff8b10fdbf91a78eea68ac3cde554c0fbc5b90a64d8d65b89ea46dcb0600f4",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1176011916/nsight-graphics/agent-harness/cli_anything/nsight_graphics/skills",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:7fff8b10fdbf91a78eea68ac3cde554c0fbc5b90a64d8d65b89ea46dcb0600f4",
+          "web_hosts": [],
+          "scripts": [
+            {
+              "path": "SKILL.md",
+              "reason": "6 shell code blocks"
+            }
+          ],
+          "programs": [
+            "--auto-export",
+            "--capture-file",
+            "--exe",
+            "--input-dir",
+            "--limit-to-frames",
+            "--output-dir",
+            "--start-after-ms",
+            "--summarize",
+            "--wait-frames",
+            "--wait-seconds",
+            "cli-anything-nsight-graphics"
+          ],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: []\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true",
+          "blockers": [
+            "the existing requires: in the SKILL.md frontmatter is not in USF form (binaries must be a list of text values and min_runtime_version a quoted text value); fix it before adding the draft"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "yikart/AiToEarn",
+      "repo_id": 937970237,
+      "commit_sha": "5c327587468445ce7dfb9364212a5402a166f50d",
+      "stars": 29086,
+      "skill_path": "project/aitoearn-web/.agents/skills/imagegen-frontend-web",
+      "digest": "sha256:12c725cbf32300301110af48cf82fb656f273b9b29b19d3056e4afc5986f1ecc",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/937970237/project/aitoearn-web/.agents/skills/imagegen-frontend-web",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:12c725cbf32300301110af48cf82fb656f273b9b29b19d3056e4afc5986f1ecc",
+          "web_hosts": [],
+          "scripts": [],
+          "programs": [],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: []\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  # shell: false is left out: no code was found, but instructions in plain words can still ask for commands. Add it if the Skill never runs any.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "rohitg00/agentmemory",
+      "repo_id": 1166408297,
+      "commit_sha": "6108cfbbdd7d980894ea56a07075da5f3ad32c9c",
+      "stars": 30784,
+      "skill_path": "plugin/skills/lesson",
+      "digest": "sha256:ab64672024605e64f86b5b78b06606a7b1118f02e6da4d2d95e60e4a8dff0ff2",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1166408297/plugin/skills/lesson",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:ab64672024605e64f86b5b78b06606a7b1118f02e6da4d2d95e60e4a8dff0ff2",
+          "web_hosts": [
+            "localhost"
+          ],
+          "scripts": [],
+          "programs": [],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: [\"localhost\"]\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  # shell: false is left out: no code was found, but instructions in plain words can still ask for commands. Add it if the Skill never runs any.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "repo_id": 1176011916,
+      "commit_sha": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "stars": 71400,
+      "skill_path": "slay_the_spire_ii/agent-harness/cli_anything/slay_the_spire_ii/skills",
+      "digest": "sha256:6a739563e6819ff02d3aeaeeb34dcb420cdec087efb71da8945ea8cbe2a718dd",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1176011916/slay_the_spire_ii/agent-harness/cli_anything/slay_the_spire_ii/skills",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:6a739563e6819ff02d3aeaeeb34dcb420cdec087efb71da8945ea8cbe2a718dd",
+          "web_hosts": [
+            "github.com",
+            "localhost"
+          ],
+          "scripts": [
+            {
+              "path": "SKILL.md",
+              "reason": "5 shell code blocks"
+            }
+          ],
+          "programs": [
+            "build.sh",
+            "cd",
+            "cli-anything-sts2",
+            "git",
+            "install_bridge.sh",
+            "pip"
+          ],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: [\"github.com\", \"localhost\"]\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true\nrequires:\n  binaries: [\"git\", \"pip\"]\n  # Well-known programs the check found in the code; add any others the Skill runs.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "github/awesome-copilot",
+      "repo_id": 1000362065,
+      "commit_sha": "43a11657b19afaa96568f4736a14f80583b8f583",
+      "stars": 41876,
+      "skill_path": "skills/agent-architecture",
+      "digest": "sha256:7ccce635fff9a41187a8ec9afcdd4c52cb46016606065a1e49235ae3753d8cde",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1000362065/skills/agent-architecture",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:7ccce635fff9a41187a8ec9afcdd4c52cb46016606065a1e49235ae3753d8cde",
+          "web_hosts": [
+            "agentskills.io",
+            "arxiv.org",
+            "aws.amazon.com",
+            "docs.langchain.com",
+            "genai.owasp.org",
+            "github.com",
+            "huggingface.co",
+            "inspect.aisi.org.uk",
+            "www.anthropic.com"
+          ],
+          "scripts": [],
+          "programs": [],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: [\"agentskills.io\", \"arxiv.org\", \"aws.amazon.com\", \"docs.langchain.com\", \"genai.owasp.org\", \"github.com\", \"huggingface.co\", \"inspect.aisi.org.uk\", \"www.anthropic.com\"]\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  # shell: false is left out: no code was found, but instructions in plain words can still ask for commands. Add it if the Skill never runs any.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "repo_id": 1241960226,
+      "commit_sha": "22cfc246eec3436e19716c3f2af8a3d7a4bbbf38",
+      "stars": 58428,
+      "skill_path": "plugins/open-code-review/skills/open-code-review-delegate",
+      "digest": "sha256:7c508c62d4f25960e000bc3526e85baf8923b991513058588dd3dc8be8c3b3c9",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1241960226/plugins/open-code-review/skills/open-code-review-delegate",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:7c508c62d4f25960e000bc3526e85baf8923b991513058588dd3dc8be8c3b3c9",
+          "web_hosts": [
+            "github.com"
+          ],
+          "scripts": [
+            {
+              "path": "SKILL.md",
+              "reason": "8 shell code blocks"
+            }
+          ],
+          "programs": [
+            "cat",
+            "git",
+            "npm",
+            "ocr"
+          ],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: [\"github.com\"]\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true\nrequires:\n  binaries: [\"git\", \"npm\"]\n  # Well-known programs the check found in the code; add any others the Skill runs.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "repo_id": 1078079172,
+      "commit_sha": "be2a406907dbc61b73e6827ded415c96139d13a2",
+      "stars": 81112,
+      "skill_path": "composio-skills/langbase-automation",
+      "digest": "sha256:e5ad59e155fbed99a6ccf8fe949777d7799d88a0707fa6a01e583b6a7ef19487",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1078079172/composio-skills/langbase-automation",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:e5ad59e155fbed99a6ccf8fe949777d7799d88a0707fa6a01e583b6a7ef19487",
+          "web_hosts": [
+            "composio.dev",
+            "rube.app"
+          ],
+          "scripts": [],
+          "programs": [],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: [\"composio.dev\", \"rube.app\"]\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  # shell: false is left out: no code was found, but instructions in plain words can still ask for commands. Add it if the Skill never runs any.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "alirezarezvani/claude-skills",
+      "repo_id": 1079084637,
+      "commit_sha": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "stars": 30964,
+      "skill_path": "c-level-advisor/skills/org-health-diagnostic",
+      "digest": "sha256:5dfebac0bde321eca3861cbcba92f20eab93187cdc9b3fff23e850a8422c9072",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1079084637/c-level-advisor/skills/org-health-diagnostic",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:5dfebac0bde321eca3861cbcba92f20eab93187cdc9b3fff23e850a8422c9072",
+          "web_hosts": [],
+          "scripts": [
+            {
+              "path": "SKILL.md",
+              "reason": "1 shell code block"
+            },
+            {
+              "path": "scripts/health_scorer.py",
+              "reason": "starts with #!"
+            }
+          ],
+          "programs": [
+            "python"
+          ],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: []\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true\nrequires:\n  binaries: [\"python\", \"python3\"]\n  # Well-known programs the check found in the code; add any others the Skill runs.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "zhaoxuya520/reverse-skill",
+      "repo_id": 1237819660,
+      "commit_sha": "b972ad0e90f26d8f044828f004da22a4a585da12",
+      "stars": 45834,
+      "skill_path": "skills/ctf-sandbox",
+      "digest": "sha256:164c4cfd42c42afbec333f71adf2cf18b4f49f6900f9a1adfbbdf1f2a75a2369",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1237819660/skills/ctf-sandbox",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:164c4cfd42c42afbec333f71adf2cf18b4f49f6900f9a1adfbbdf1f2a75a2369",
+          "web_hosts": [],
+          "scripts": [],
+          "programs": [],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: []\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  # shell: false is left out: no code was found, but instructions in plain words can still ask for commands. Add it if the Skill never runs any.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "wshobson/agents",
+      "repo_id": 1025856648,
+      "commit_sha": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+      "stars": 43268,
+      "skill_path": "plugins/data-engineering/skills/dbt-transformation-patterns",
+      "digest": "sha256:a71a35f6208502c6656eea75779a92aa2853208915b19cc003c38ee7fa851b18",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1025856648/plugins/data-engineering/skills/dbt-transformation-patterns",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:a71a35f6208502c6656eea75779a92aa2853208915b19cc003c38ee7fa851b18",
+          "web_hosts": [],
+          "scripts": [
+            {
+              "path": "references/details.md",
+              "reason": "1 shell code block"
+            }
+          ],
+          "programs": [
+            "dbt"
+          ],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: []\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "repo_id": 1176011916,
+      "commit_sha": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "stars": 71400,
+      "skill_path": "skills/cli-anything-sbox",
+      "digest": "sha256:1f4fda54746693efcaf738b248ab2e27b034f543a5c6f9072e7fdb2e323a4078",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1176011916/skills/cli-anything-sbox",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:1f4fda54746693efcaf738b248ab2e27b034f543a5c6f9072e7fdb2e323a4078",
+          "web_hosts": [
+            "github.com"
+          ],
+          "scripts": [
+            {
+              "path": "SKILL.md",
+              "reason": "16 shell code blocks"
+            }
+          ],
+          "programs": [
+            "--components",
+            "--has-tag",
+            "--json",
+            "--rpc-methods",
+            "-o",
+            "cd",
+            "cli-anything-sbox",
+            "pip"
+          ],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: [\"github.com\"]\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true\nrequires:\n  binaries: [\"jq\", \"pip\"]\n  # Well-known programs the check found in the code; add any others the Skill runs.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "EveryInc/compound-engineering-plugin",
+      "repo_id": 1073224021,
+      "commit_sha": "fc5b828b43fbed47dc05e07dd9d1967b0b1bce13",
+      "stars": 26348,
+      "skill_path": "tests/skill-eval-cell/fixtures/review-roster-skill-prose/skills/release-notes",
+      "digest": "sha256:89953512018dd285cc0714d4d0bb52d1c589ba21567c0aeebfb40f7784ea33ac",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1073224021/tests/skill-eval-cell/fixtures/review-roster-skill-prose/skills/release-notes",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:89953512018dd285cc0714d4d0bb52d1c589ba21567c0aeebfb40f7784ea33ac",
+          "web_hosts": [],
+          "scripts": [],
+          "programs": [],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: []\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  # shell: false is left out: no code was found, but instructions in plain words can still ask for commands. Add it if the Skill never runs any.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "Imbad0202/academic-research-skills",
+      "repo_id": 1167300963,
+      "commit_sha": "97ae9e7961b6efd1faf6b3b9161c8460fa3dccd0",
+      "stars": 59801,
+      "skill_path": "sr-screener",
+      "digest": "sha256:6d5db1a4aabbde2cbdf6954012b1e0e68eb5e2c43b9ba045bc2276b19484950b",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1167300963/sr-screener",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:6d5db1a4aabbde2cbdf6954012b1e0e68eb5e2c43b9ba045bc2276b19484950b",
+          "web_hosts": [
+            "doi.org",
+            "github.com",
+            "pubmed.ncbi.nlm.nih.gov"
+          ],
+          "scripts": [
+            {
+              "path": "SKILL.md",
+              "reason": "1 shell code block"
+            },
+            {
+              "path": "scripts/build_outputs.py",
+              "reason": "starts with #!"
+            },
+            {
+              "path": "scripts/build_workflow.py",
+              "reason": "starts with #!"
+            },
+            {
+              "path": "scripts/merge_decisions.py",
+              "reason": "starts with #!"
+            },
+            {
+              "path": "scripts/prepare_fulltext.py",
+              "reason": "starts with #!"
+            },
+            {
+              "path": "scripts/prepare_records.py",
+              "reason": "starts with #!"
+            },
+            {
+              "path": "scripts/srlib.py",
+              "reason": ".py file"
+            },
+            {
+              "path": "templates/workflows/ft_screening.template.js",
+              "reason": ".js file"
+            },
+            {
+              "path": "templates/workflows/ta_screening.template.js",
+              "reason": ".js file"
+            }
+          ],
+          "programs": [
+            "python"
+          ],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: [\"doi.org\", \"github.com\", \"pubmed.ncbi.nlm.nih.gov\"]\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true\nrequires:\n  binaries: [\"python3\"]\n  # Well-known programs the check found in the code; add any others the Skill runs.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "repo_id": 1136590548,
+      "commit_sha": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "stars": 317427,
+      "skill_path": "skills/brand-voice",
+      "digest": "sha256:797f37f0ee82c8cd5117a3aeb4fa48db05ef8739e647c595c2fd2443adf16cc4",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1136590548/skills/brand-voice",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:797f37f0ee82c8cd5117a3aeb4fa48db05ef8739e647c595c2fd2443adf16cc4",
+          "web_hosts": [],
+          "scripts": [],
+          "programs": [],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: []\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  # shell: false is left out: no code was found, but instructions in plain words can still ask for commands. Add it if the Skill never runs any.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "garrytan/gstack",
+      "repo_id": 1179264259,
+      "commit_sha": "bb0482d76676074cce9c96cd003a6f3049580c7d",
+      "stars": 142668,
+      "skill_path": "benchmark-models",
+      "digest": "sha256:e2f2732dff8b054f48e842abcf694dc874ff5b2c6aa9f136cf5e6c4a5b116f2e",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1179264259/benchmark-models",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:e2f2732dff8b054f48e842abcf694dc874ff5b2c6aa9f136cf5e6c4a5b116f2e",
+          "web_hosts": [],
+          "scripts": [
+            {
+              "path": "SKILL.md",
+              "reason": "7 shell code blocks"
+            }
+          ],
+          "programs": [
+            "echo",
+            "gstack-skill-end",
+            "gstack-skill-start",
+            "mkdir",
+            "rev-parse"
+          ],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: []\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true\nrequires:\n  binaries: [\"git\"]\n  # Well-known programs the check found in the code; add any others the Skill runs.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "phuryn/pm-skills",
+      "repo_id": 1170266927,
+      "commit_sha": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+      "stars": 28560,
+      "skill_path": "pm-go-to-market/skills/growth-loops",
+      "digest": "sha256:2c8130395ba4c9674da8c3e969f5121170a55ab12630ad58b94d4263d1cf352d",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1170266927/pm-go-to-market/skills/growth-loops",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:2c8130395ba4c9674da8c3e969f5121170a55ab12630ad58b94d4263d1cf352d",
+          "web_hosts": [
+            "www.productcompass.pm"
+          ],
+          "scripts": [],
+          "programs": [],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: [\"www.productcompass.pm\"]\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  # shell: false is left out: no code was found, but instructions in plain words can still ask for commands. Add it if the Skill never runs any.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+      "repo_id": 1166506614,
+      "commit_sha": "54a798831d2266a3ca61ce68a7acb80b81160d57",
+      "stars": 37214,
+      "skill_path": "skills/implementing-pod-security-admission-controller",
+      "digest": "sha256:d858385cf3b7c7bebcde4ad1258cd7499e33678a4603642d48e78686c5c8b209",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1166506614/skills/implementing-pod-security-admission-controller",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:d858385cf3b7c7bebcde4ad1258cd7499e33678a4603642d48e78686c5c8b209",
+          "web_hosts": [
+            "www.apache.org"
+          ],
+          "scripts": [
+            {
+              "path": "SKILL.md",
+              "reason": "9 shell code blocks"
+            },
+            {
+              "path": "references/api-reference.md",
+              "reason": "2 shell code blocks"
+            },
+            {
+              "path": "references/workflows.md",
+              "reason": "2 shell code blocks"
+            },
+            {
+              "path": "scripts/agent.py",
+              "reason": "starts with #!"
+            },
+            {
+              "path": "scripts/process.py",
+              "reason": "starts with #!"
+            }
+          ],
+          "programs": [
+            "--overwrite",
+            "done",
+            "echo",
+            "for",
+            "jq",
+            "kube-apiserver",
+            "kubectl",
+            "pip",
+            "psa-config.yaml"
+          ],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: [\"www.apache.org\"]\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true\nrequires:\n  binaries: [\"jq\", \"kubectl\", \"pip\", \"python3\"]\n  # Well-known programs the check found in the code; add any others the Skill runs.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "repo_id": 1136590548,
+      "commit_sha": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "stars": 317427,
+      "skill_path": "pi/core/skills/react-patterns",
+      "digest": "sha256:94cd0eca0b0b868a804713effc933f4b33b83711adb07839d04053f7fab57388",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1136590548/pi/core/skills/react-patterns",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:94cd0eca0b0b868a804713effc933f4b33b83711adb07839d04053f7fab57388",
+          "web_hosts": [],
+          "scripts": [],
+          "programs": [],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: []\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "usestrix/strix",
+      "repo_id": 1032808806,
+      "commit_sha": "8215c77901eb6db6aa31aa719483460b0b9cf8a4",
+      "stars": 79328,
+      "skill_path": "skills/ci-security-scanning-with-strix",
+      "digest": "sha256:809767bfab7b4ff3226977e6a7ac47b56b38971b93416ea26944b716fbb23ac0",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1032808806/skills/ci-security-scanning-with-strix",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:809767bfab7b4ff3226977e6a7ac47b56b38971b93416ea26944b716fbb23ac0",
+          "web_hosts": [
+            "docs.strix.ai",
+            "strix.ai"
+          ],
+          "scripts": [
+            {
+              "path": "SKILL.md",
+              "reason": "2 shell code blocks"
+            }
+          ],
+          "programs": [
+            "curl",
+            "echo",
+            "exit",
+            "fi",
+            "if",
+            "strix",
+            "symbolic-ref"
+          ],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: [\"docs.strix.ai\", \"strix.ai\"]\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true\nrequires:\n  binaries: [\"bash\", \"curl\", \"git\"]\n  # Well-known programs the check found in the code; add any others the Skill runs.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "davila7/claude-code-templates",
+      "repo_id": 1013480284,
+      "commit_sha": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
+      "stars": 34843,
+      "skill_path": "cli-tool/components/skills/enterprise-communication/regulatory-affairs-head",
+      "digest": "sha256:49dd4a4b0d0ee6c503d5d33673b31829c26b31137eacc5322e80c2e0c2a3c41d",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1013480284/cli-tool/components/skills/enterprise-communication/regulatory-affairs-head",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:49dd4a4b0d0ee6c503d5d33673b31829c26b31137eacc5322e80c2e0c2a3c41d",
+          "web_hosts": [],
+          "scripts": [
+            {
+              "path": "scripts/regulatory_tracker.py",
+              "reason": "starts with #!"
+            }
+          ],
+          "programs": [],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: []\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true\nrequires:\n  binaries: [\"python3\"]\n  # Well-known programs the check found in the code; add any others the Skill runs.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "HKUDS/DeepTutor",
+      "repo_id": 1124219907,
+      "commit_sha": "a3bbcc70b34bd19d603fd1c702cc40c5936105a7",
+      "stars": 65891,
+      "skill_path": "deeptutor/skills/builtin/pptx",
+      "digest": "sha256:d6e8516d4fadf91a45b7767da6845532f8133044a0763b208695aa54a84e5c73",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1124219907/deeptutor/skills/builtin/pptx",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:d6e8516d4fadf91a45b7767da6845532f8133044a0763b208695aa54a84e5c73",
+          "web_hosts": [],
+          "scripts": [],
+          "programs": [],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: []\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "HKUDS/DeepTutor",
+      "repo_id": 1124219907,
+      "commit_sha": "a3bbcc70b34bd19d603fd1c702cc40c5936105a7",
+      "stars": 65891,
+      "skill_path": ".github/skills/pr-maintainer",
+      "digest": "sha256:532e751710d12ad51c7bd06417b4f4ce3c4fac1d2cf8a183666ae676000f05c0",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1124219907/.github/skills/pr-maintainer",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:532e751710d12ad51c7bd06417b4f4ce3c4fac1d2cf8a183666ae676000f05c0",
+          "web_hosts": [],
+          "scripts": [
+            {
+              "path": "SKILL.md",
+              "reason": "2 shell code blocks"
+            }
+          ],
+          "programs": [
+            "--json",
+            "--search",
+            "gh"
+          ],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: []\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true\nrequires:\n  binaries: [\"gh\"]\n  # Well-known programs the check found in the code; add any others the Skill runs.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+      "repo_id": 1166506614,
+      "commit_sha": "54a798831d2266a3ca61ce68a7acb80b81160d57",
+      "stars": 37214,
+      "skill_path": "skills/analyzing-persistence-mechanisms-in-linux",
+      "digest": "sha256:00e9b1f2b37a1f4a1b3e5cc2cd6f60a7c4b15ef20f4632cbc9a76696b89c153f",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1166506614/skills/analyzing-persistence-mechanisms-in-linux",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:00e9b1f2b37a1f4a1b3e5cc2cd6f60a7c4b15ef20f4632cbc9a76696b89c153f",
+          "web_hosts": [
+            "www.apache.org"
+          ],
+          "scripts": [
+            {
+              "path": "references/api-reference.md",
+              "reason": "5 shell code blocks"
+            },
+            {
+              "path": "scripts/agent.py",
+              "reason": "starts with #!"
+            }
+          ],
+          "programs": [
+            "-w",
+            "ausearch",
+            "cat",
+            "crontab",
+            "done",
+            "find",
+            "for",
+            "grep",
+            "ls",
+            "systemctl"
+          ],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: [\"www.apache.org\"]\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true\nrequires:\n  binaries: [\"crontab\", \"dpkg\", \"env\", \"python3\", \"sh\", \"systemctl\"]\n  # Well-known programs the check found in the code; add any others the Skill runs.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "topoteretes/cognee",
+      "repo_id": 679343504,
+      "commit_sha": "351fc3274bd7697307e5caec3cd487fdcac62329",
+      "stars": 33862,
+      "skill_path": "examples/demos/feedback/skill_feedback_loop/skills/pr-comment-evaluator",
+      "digest": "sha256:e2b46dc64ea9c5a0538f0c86d53b0f9f0a405ebd7368a4de87bed062e51a5f91",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/679343504/examples/demos/feedback/skill_feedback_loop/skills/pr-comment-evaluator",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:e2b46dc64ea9c5a0538f0c86d53b0f9f0a405ebd7368a4de87bed062e51a5f91",
+          "web_hosts": [],
+          "scripts": [],
+          "programs": [],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: []\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  # shell: false is left out: no code was found, but instructions in plain words can still ask for commands. Add it if the Skill never runs any.",
+          "blockers": []
+        }
+      }
+    },
+    {
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "repo_id": 1131513930,
+      "commit_sha": "c30140c757ac975f99731bda6e4058e14579bdca",
+      "stars": 76308,
+      "skill_path": "plugin/skills/stock_analyzer",
+      "digest": "sha256:1bf710c866f6134f9e515f0a257e69586ff6c7cfb8175d63365c1f957ec0719e",
+      "exit_code": 0,
+      "check": {
+        "skill_dir": "tmp-clones/1131513930/plugin/skills/stock_analyzer",
+        "usf_format": "owasp.usf/v1.0",
+        "ok": true,
+        "profile": {
+          "profile": "mago.observed-profile/v1",
+          "digest": "sha256:1bf710c866f6134f9e515f0a257e69586ff6c7cfb8175d63365c1f957ec0719e",
+          "web_hosts": [
+            "github.com",
+            "x.ai"
+          ],
+          "scripts": [],
+          "programs": [],
+          "not_searched": {
+            "media": [],
+            "unreadable": [],
+            "ignored": []
+          },
+          "complete": true
+        },
+        "manifest": null,
+        "declared": false,
+        "manifestError": null,
+        "undeclaredHosts": [],
+        "problems": [],
+        "notes": [
+          "SKILL.md has no USF \"permissions\" block, so only what its files show is reported"
+        ],
+        "draft": {
+          "text": "# Drafted by Mago SKI Skill Check from what this Skill's files show. Review it before you paste it:\n# it lists what the files contain, not what the Skill should be allowed to do.\npermissions:\n  network:\n    allow: [\"github.com\", \"x.ai\"]\n    # deny: \"*\" is left out: programs (such as gh or npm), code that builds addresses and instructions in plain words\n    # reach sites no file names. Add it once allow lists every site the Skill reaches.\n  shell: true",
+          "blockers": []
+        }
+      }
+    }
+  ]
+}
