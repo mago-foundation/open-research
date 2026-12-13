@@ -76,7 +76,7 @@ rank,repo,repo_url,repo_id,commit_sha,commit_url,stars,skill_count,total_skills_
 75,yamadashy/repomix,https://github.com/yamadashy/repomix,828119367,597d8773d6e8dd21203df1da02b9f17b957a4dd9,https://github.com/yamadashy/repomix/tree/597d8773d6e8dd21203df1da02b9f17b957a4dd9,29653,6,6,false,2026-12-06T14:34:55.302Z
 76,openai/skills,https://github.com/openai/skills,1103643573,49f948faa9258a0c61caceaf225e179651397431,https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431,29347,30,44,true,2026-12-06T14:35:09.036Z
 77,yikart/AiToEarn,https://github.com/yikart/AiToEarn,937970237,5c327587468445ce7dfb9364212a5402a166f50d,https://github.com/yikart/AiToEarn/tree/5c327587468445ce7dfb9364212a5402a166f50d,29086,30,144,true,2026-12-06T14:39:00.299Z
-78,anonymized/repo-1,,0,0000000000000000000000000000000000000000,,28941,30,34,true,2026-12-06T14:41:29.543Z
+78,anonymized/repo-1,,0,0000000000000000000000000000000000000000,,29000,30,34,true,2026-12-06T14:41:29.543Z
 79,phuryn/pm-skills,https://github.com/phuryn/pm-skills,1170266927,9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef,https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef,28560,30,72,true,2026-12-06T14:43:11.086Z
 80,OthmanAdi/planning-with-files,https://github.com/OthmanAdi/planning-with-files,1127110039,33994b7ba5cbf4cd6c8c2dd5ef8d5b6c78846793,https://github.com/OthmanAdi/planning-with-files/tree/33994b7ba5cbf4cd6c8c2dd5ef8d5b6c78846793,28386,18,18,false,2026-12-06T14:44:02.897Z
 81,JimLiu/baoyu-skills,https://github.com/JimLiu/baoyu-skills,1133207146,bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c,https://github.com/JimLiu/baoyu-skills/tree/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c,28252,23,23,false,2026-12-06T14:45:46.082Z

@@ -42,7 +42,9 @@ Paths in the results and scripts are relative to the scan's working folder; mach
 
 ## Anonymization
 
-One scanned repository is shown as `anonymized/repo-1`. Its name, GitHub repository id, pinned commit (shown as zeros) and the paths of its 30 Skills (shown as `skill-01` to `skill-30`) were replaced in every file. Its star count, Skill counts and tree digests are unchanged, so totals and digests still add up. No other repository was changed.
+One scanned repository is shown as `anonymized/repo-1`. Its name, GitHub repository id, pinned commit (shown as zeros) and the paths of its 30 Skills (shown as `skill-01` to `skill-30`) were replaced in every file. Its star count is rounded to the nearest thousand and its repository size is left out. Its Skill counts and tree digests are unchanged, so totals and digests still add up.
+
+Three repositories that were discovery candidates but were not scanned are shown in `candidates.jsonl` as `anonymized/candidate-1` to `anonymized/candidate-3`, with their ids and clone URLs removed. No other repository was changed.
 
 ## Archive (not published)
 
@@ -53,5 +55,7 @@ One scanned repository is shown as `anonymized/repo-1`. Its name, GitHub reposit
 ## Limits
 
 - These figures are structural observations from `mago-ski check` 0.5.1. They do not judge whether any Skill is safe or malicious.
+- Repositories are named as they were on the public commits pinned in `repositories.json`. Being listed here, or having scripts, external hosts or a blocked draft, is not a finding against a repository. Host lists include test and example addresses (such as `evil.example`) taken from the Skills' own files, and Skills on security topics are listed by their own names.
+- If you maintain a listed repository and want it shown anonymized, open an issue in this repository.
 - The sample favors popular repositories: GitHub search ranks higher-starred and recently indexed repositories first, and the per-repository cap under-represents large monorepos.
 - This was a single run on one host, on the commits pinned in `repositories.json`.

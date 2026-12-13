@@ -4,7 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 
 const WORK_DIR = path.join(os.homedir(), 'mago-skill-scan-2026-12');
-const SYNC_DIR = '/mnt/d/mago/mago-skill-scan-2026-12';
+const SYNC_DIR = process.env.SYNC_DIR || path.join(WORK_DIR, 'synced');
 const ARCHIVE_ROOT = path.join(WORK_DIR, 'skills-archive');
 const CLONE_ROOT = path.join(WORK_DIR, 'tmp-archive-clones');
 const MAGO_SKI = path.join(os.homedir(), 'mago-scan-bin/node_modules/.bin/mago-ski');

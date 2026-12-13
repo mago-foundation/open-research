@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 
 const WORK_DIR = path.join(os.homedir(), 'mago-skill-scan-2026-12');
-const SYNC_DIR = '/mnt/d/mago/mago-skill-scan-2026-12';
+const SYNC_DIR = process.env.SYNC_DIR || path.join(WORK_DIR, 'synced');
 
 const ENV_PATH = path.join(WORK_DIR, 'env.json');
 const CORPUS_PATH = path.join(WORK_DIR, 'corpus.jsonl');
